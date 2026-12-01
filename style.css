@@ -56,14 +56,14 @@
        }
 
        .title h2 {
-           font-size: 40px;
+           font-size: 30px;
            margin-bottom: 10px;
 
            letter-spacing: 5px;
        }
 
        .title h3 {
-           font-size: 25px;
+           font-size: 20px;
            font-weight: bold;
        }
 
@@ -129,7 +129,7 @@
        /*입력카드*/
        .card02 {
            width: 90%;
-           height: 430px;
+           height: 380px;
            margin: 0px auto;
            background-color: #FFFDF4;
            border: 5px dashed rgb(56, 30, 5);
@@ -160,7 +160,7 @@
            color: #429B43;
            font-size: 22px;
            text-align: center;
-           padding-top: 32px;
+           padding-top: 16px;
            font-style: italic;
            font-weight: bold;
        }
@@ -381,24 +381,6 @@
            font-size: 20px;
        }
 
-       /*tabs*/
-       /* .tabs {
-           display: flex;
-           border-top: 1px solid #aaa;
-           border-bottom: 1px solid #aaa;
-           margin: 20px 0px;
-           justify-content: center;
-       }
-
-       .tabs li {
-           padding: 20px;
-           cursor: pointer;
-       }
-
-       .tabs li.on {
-           color: #526B3C;
-           font-weight: bold;
-       } */
 
        /*취소선*/
        .task-done {
@@ -453,6 +435,10 @@
            display: block;
            z-index: 102;
 
+       }
+
+       #main .start img:hover {
+           background-color: #B7D98B;
        }
 
        #main .start p {
