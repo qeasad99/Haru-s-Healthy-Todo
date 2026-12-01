@@ -500,7 +500,7 @@
            color: #0c5513;
            text-align: center;
            margin: 0 auto;
-           padding-top: 180px;
+           padding-top: 150px;
            /* position: absolute;
            top: 25%;
            left: 32%;
@@ -527,7 +527,7 @@
            gap: 50px;
            justify-content: center;
            align-items: center;
-           padding-top: 60px;
+           padding-top: 40px;
        }
 
        /*하루캐릭터 카드*/
