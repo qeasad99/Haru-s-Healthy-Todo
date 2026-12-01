@@ -1,0 +1,692 @@
+   * {
+       margin: 0px;
+       padding: 0px;
+       box-sizing: border-box;
+       word-break: keep-all;
+   }
+
+   ul {
+       list-style: none;
+   }
+
+   .jua-regular {
+       font-family: "Jua", sans-serif;
+       font-weight: 400;
+       font-style: normal;
+   }
+
+   body {
+       font-family: "Jua", sans-serif;
+       font-weight: 400;
+       font-style: normal;
+   }
+
+   @media (max-width:768px) {
+       #main {
+           width: 100%;
+           height: 100vh;
+           min-height: 700px;
+           position: relative;
+
+       }
+
+       #main .start {
+           display: none;
+       }
+
+       #main .bg {
+           width: 100%;
+           height: 100%;
+           background-image: url(img/mobile-bg.png);
+           background-position: center;
+           background-repeat: no-repeat;
+           background-size: cover;
+           position: relative;
+
+       }
+
+       .title {
+           width: 100%;
+           max-width: 1000px;
+           color: #0c5513;
+           text-align: center;
+           padding-top: 60px;
+
+
+       }
+
+       .title h2 {
+           font-size: 40px;
+           margin-bottom: 10px;
+
+           letter-spacing: 5px;
+       }
+
+       .title h3 {
+           font-size: 25px;
+           font-weight: bold;
+       }
+
+       /*하루캐릭터 카드*/
+       .card01 {
+           width: 32%;
+           height: 300px;
+           background-color: #FFFDF4;
+           border: 5px solid rgb(56, 30, 5);
+           border-radius: 20px;
+           padding: 20px;
+           margin: 20px auto;
+
+       }
+
+       .card01 img {
+           width: 100%;
+           height: 180px;
+           display: block;
+           object-fit: contain;
+       }
+
+       .card01 p {
+           height: 45px;
+           text-align: center;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           margin-top: 5px;
+       }
+
+       .card01-01,
+       .card01-02,
+       .card01-03,
+       .card01-04,
+       .card01-05,
+       .card01-06 {
+           display: none;
+       }
+
+       .card01-01 {
+           display: block;
+       }
+
+       /*내비게이션*/
+       .navi {
+           width: 100%;
+           display: flex;
+           gap: 10px;
+           padding-left: 20px;
+       }
+
+       .navi li {
+           width: 30px;
+           height: 5px;
+           background-color: #ccc;
+       }
+
+       .navi li.on {
+           background-color: #347A42;
+       }
+
+       /*입력카드*/
+       .card02 {
+           width: 90%;
+           height: 430px;
+           margin: 0px auto;
+           background-color: #FFFDF4;
+           border: 5px dashed rgb(56, 30, 5);
+           border-radius: 20px;
+           padding: 20px;
+           overflow: hidden;
+       }
+
+       .card02 #user {
+           font-family: none;
+       }
+
+       .card02 h4 {
+           font-size: 25px;
+           margin-bottom: 5px;
+           font-weight: bold;
+       }
+
+       .card02 .card02-1 {
+           display: flex;
+           gap: 10px;
+           align-items: center;
+
+       }
+
+       .card02 #Message {
+           display: none;
+           color: #429B43;
+           font-size: 22px;
+           text-align: center;
+           padding-top: 32px;
+           font-style: italic;
+           font-weight: bold;
+       }
+
+       .card02 #add {
+           color: #0c5513;
+           cursor: pointer;
+           font-size: 20px;
+       }
+
+       .card02 #taskBoard {
+           max-height: 220px;
+           overflow-y: auto;
+           overflow-x: hidden;
+           font-family: none;
+
+       }
+
+       .card02 #taskBoard .task {
+           width: 100%;
+           background-color: #B7D98B;
+           border-radius: 10px;
+           display: flex;
+           justify-content: space-between;
+           margin-top: 10px;
+           padding: 10px 20px;
+       }
+
+       .card02 #taskBoard .icon {
+           display: flex;
+           gap: 10px;
+           cursor: pointer;
+           color: #0c5513;
+           font-size: 20px;
+       }
+
+
+       /*취소선*/
+       .task-done {
+           text-decoration: line-through;
+       }
+   }
+
+   @media (min-width:769px) and (max-width:1199px) {
+       #main {
+           width: 100%;
+           height: 100vh;
+           min-height: 700px;
+           position: relative;
+
+       }
+
+       #main .start {
+           display: none;
+       }
+
+       #main .bg {
+           width: 100%;
+           height: 100%;
+           background-image: url(img/mobile-bg.png);
+           background-position: center;
+           background-repeat: no-repeat;
+           background-size: cover;
+           position: relative;
+
+       }
+
+       .title {
+           width: 100%;
+           max-width: 1000px;
+           color: #0c5513;
+           text-align: center;
+           padding-top: 80px;
+
+
+       }
+
+       .title h2 {
+           font-size: 40px;
+           margin-bottom: 10px;
+
+           letter-spacing: 5px;
+       }
+
+       .title h3 {
+           font-size: 25px;
+           font-weight: bold;
+       }
+
+       /*하루캐릭터 카드*/
+       .card01 {
+           width: 32%;
+           height: 300px;
+           background-color: #FFFDF4;
+           border: 5px solid rgb(56, 30, 5);
+           border-radius: 20px;
+           padding: 20px;
+           margin: 30px auto;
+
+       }
+
+       .card01 img {
+           width: 100%;
+           height: 180px;
+           display: block;
+           object-fit: contain;
+       }
+
+       .card01 p {
+           height: 45px;
+           text-align: center;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           margin-top: 5px;
+       }
+
+       .card01-01,
+       .card01-02,
+       .card01-03,
+       .card01-04,
+       .card01-05,
+       .card01-06 {
+           display: none;
+       }
+
+       .card01-01 {
+           display: block;
+       }
+
+       /*내비게이션*/
+       .navi {
+           width: 100%;
+           display: flex;
+           gap: 10px;
+           padding-left: 20px;
+       }
+
+       .navi li {
+           width: 30px;
+           height: 5px;
+           background-color: #ccc;
+       }
+
+       .navi li.on {
+           background-color: #347A42;
+       }
+
+       /*입력카드*/
+       .card02 {
+           width: 90%;
+           height: 430px;
+           margin: 0px auto;
+           background-color: #FFFDF4;
+           border: 5px dashed rgb(56, 30, 5);
+           border-radius: 20px;
+           padding: 20px;
+           overflow: hidden;
+
+       }
+
+       .card02 #user {
+           font-family: none;
+       }
+
+
+       .card02 h4 {
+           font-size: 25px;
+           margin-bottom: 5px;
+           font-weight: bold;
+       }
+
+       .card02 .card02-1 {
+           display: flex;
+           gap: 10px;
+           align-items: center;
+
+       }
+
+       .card02 #Message {
+           display: none;
+           color: #429B43;
+           font-size: 22px;
+           text-align: center;
+           padding-top: 32px;
+           font-style: italic;
+           font-weight: bold;
+       }
+
+       .card02 #add {
+           color: #0c5513;
+           cursor: pointer;
+           font-size: 20px;
+       }
+
+       .card02 #taskBoard {
+           max-height: 220px;
+           overflow-y: auto;
+           overflow-x: hidden;
+           font-family: none;
+       }
+
+       .card02 #taskBoard .task {
+           width: 100%;
+           background-color: #B7D98B;
+           border-radius: 10px;
+           display: flex;
+           justify-content: space-between;
+           margin-top: 10px;
+           padding: 10px 20px;
+       }
+
+       .card02 #taskBoard .icon {
+           display: flex;
+           gap: 10px;
+           cursor: pointer;
+           color: #0c5513;
+           font-size: 20px;
+       }
+
+       /*tabs*/
+       /* .tabs {
+           display: flex;
+           border-top: 1px solid #aaa;
+           border-bottom: 1px solid #aaa;
+           margin: 20px 0px;
+           justify-content: center;
+       }
+
+       .tabs li {
+           padding: 20px;
+           cursor: pointer;
+       }
+
+       .tabs li.on {
+           color: #526B3C;
+           font-weight: bold;
+       } */
+
+       /*취소선*/
+       .task-done {
+           text-decoration: line-through;
+       }
+   }
+
+   @media (min-width:1200px) {
+       #main {
+           width: 100%;
+           height: 100vh;
+           min-height: 700px;
+           position: relative;
+
+       }
+
+
+       #main .start {
+           position: absolute;
+           top: 50%;
+           left: 50%;
+           transform: translate(-50%, -50%);
+           z-index: 100;
+
+       }
+
+       #main .start::after {
+           content: "";
+           width: 1300px;
+           height: 705px;
+           background-color: rgba(0, 0, 0, 1);
+
+
+           position: absolute;
+           top: 50%;
+           left: 50%;
+           transform: translate(-50%, -56%);
+
+
+           border-radius: 25px;
+           z-index: 101;
+       }
+
+       #main .start img {
+           width: 400px;
+           height: 450px;
+           position: absolute;
+           top: 50%;
+           left: 50%;
+           transform: translate(-50%, -55%);
+           border-radius: 20px;
+           display: block;
+           z-index: 102;
+
+       }
+
+       #main .start p {
+           width: 700px;
+           z-index: 103;
+           text-align: center;
+       }
+
+       #main .start p:nth-of-type(1) {
+           font-size: 20px;
+           font-weight: bold;
+           position: absolute;
+           top: 50%;
+           left: 50%;
+           transform: translate(-50%, 100%);
+       }
+
+       #main .start p:nth-of-type(2) {
+           font-size: 15px;
+           color: #526B3C;
+           font-weight: bold;
+           position: absolute;
+           top: 30%;
+           left: 50%;
+           transform: translate(-50%, 150%);
+       }
+
+       #main .start .button {
+           width: 200px;
+           height: 50px;
+           cursor: pointer;
+           position: absolute;
+           top: 30%;
+           left: 50%;
+           transform: translate(-50%, 230%);
+           z-index: 103;
+           display: block;
+
+       }
+
+
+       /*메인화면*/
+
+
+       #main .bg {
+           width: 100%;
+           height: 100%;
+           background-image: url(img/bg.png);
+           background-position: center;
+           background-repeat: no-repeat;
+           background-size: cover;
+           position: relative;
+
+       }
+
+       .title {
+           width: 100%;
+           max-width: 1000px;
+           color: #0c5513;
+           text-align: center;
+           margin: 0 auto;
+           padding-top: 150px;
+           /* position: absolute;
+           top: 25%;
+           left: 32%;
+           transform: translateX(-50%); */
+
+       }
+
+       .title h2 {
+           font-size: 40px;
+           margin-bottom: 10px;
+
+           letter-spacing: 5px;
+       }
+
+       .title h3 {
+           font-size: 20px;
+           font-weight: bold;
+
+       }
+
+       /*카드 배치*/
+       .cards {
+           display: flex;
+           gap: 50px;
+           justify-content: center;
+           align-items: center;
+           padding-top: 10px;
+       }
+
+       /*하루캐릭터 카드*/
+       .card01 {
+           width: 350px;
+           height: 500px;
+           background-color: #FFFDF4;
+           border: 5px solid rgb(56, 30, 5);
+           border-radius: 20px;
+           padding: 20px;
+           margin-top: 5px;
+           /* position: absolute;
+           top: 38%;
+           left: 24%; */
+       }
+
+       .card01 img {
+           width: 100%;
+           height: 200px;
+           display: block;
+           object-fit: contain;
+           margin-top: 50px;
+       }
+
+       .card01 p {
+
+           height: 45px;
+           text-align: center;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           margin-top: 40px;
+       }
+
+       .card01-01,
+       .card01-02,
+       .card01-03,
+       .card01-04,
+       .card01-05,
+       .card01-06 {
+           display: none;
+       }
+
+       .card01-01 {
+           display: block;
+       }
+
+       /*내비게이션*/
+       .navi {
+           width: 100%;
+           display: flex;
+           gap: 10px;
+           margin-top: 20px;
+           padding-left: 65px;
+       }
+
+       .navi li {
+           width: 30px;
+           height: 5px;
+           background-color: #ccc;
+       }
+
+       .navi li.on {
+           background-color: #347A42;
+       }
+
+       /*입력카드*/
+       .card02 {
+           width: 700px;
+           height: 500px;
+           background-color: #FFFDF4;
+           border: 5px dashed rgb(56, 30, 5);
+           border-radius: 20px;
+           padding: 40px;
+           /* position: absolute;
+           top: 16%;
+           right: 22%; */
+           overflow: hidden;
+       }
+
+       .card02 #user {
+           font-family: none;
+       }
+
+
+
+       .card02 h4 {
+           font-size: 25px;
+           margin-bottom: 20px;
+           font-weight: bold;
+       }
+
+       .card02 .card02-1 {
+           display: flex;
+           gap: 10px;
+           align-items: center;
+
+       }
+
+       .card02 #Message {
+           display: none;
+           color: #429B43;
+           font-size: 22px;
+           text-align: center;
+           padding-top: 35px;
+           font-style: italic;
+           font-weight: bold;
+
+       }
+
+       .card02 #add {
+           color: #0c5513;
+           cursor: pointer;
+           font-size: 20px;
+       }
+
+       .card02 #taskBoard {
+           max-height: 250px;
+           overflow-y: auto;
+           overflow-x: hidden;
+           margin-top: 20px;
+           font-family: none;
+       }
+
+       .card02 #taskBoard .task {
+           width: 100%;
+           background-color: #B7D98B;
+           border-radius: 10px;
+           display: flex;
+           justify-content: space-between;
+           margin-top: 20px;
+           padding: 10px 20px;
+       }
+
+       .card02 #taskBoard .icon {
+           display: flex;
+           gap: 10px;
+           cursor: pointer;
+           color: #0c5513;
+           font-size: 20px;
+       }
+
+       /*취소선*/
+       .task-done {
+           text-decoration: line-through;
+       }
+
+   }
